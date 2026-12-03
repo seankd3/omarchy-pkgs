@@ -345,6 +345,7 @@
  {"dir":"omarchy-emacs","pkgbase":"omarchy-emacs","arches":["aarch64","x86_64"],"names":["omarchy-emacs"],"provides":[],"replaces":[]},
  {"dir":"omarchy-fish","pkgbase":"omarchy-fish","arches":["aarch64","x86_64"],"names":["omarchy-fish"],"provides":[],"replaces":[]},
  {"dir":"omarchy-hyprland-titlebars","pkgbase":"omarchy-hyprland-titlebars","arches":["aarch64","x86_64"],"names":["omarchy-hyprland-titlebars"],"provides":[],"replaces":[]},
+ {"dir":"omarchy-live-themes","pkgbase":"omarchy-live-themes","arches":["aarch64","x86_64"],"names":["omarchy-live-themes"],"provides":[],"replaces":[]},
  {"dir":"omarchy-local-ai","pkgbase":"omarchy-local-ai","arches":["aarch64","x86_64"],"names":["omarchy-local-ai"],"provides":[],"replaces":[]},
  {"dir":"omarchy-mac","pkgbase":"omarchy-mac","arches":["aarch64"],"names":["omarchy-mac"],"provides":["omarchy-platform"],"replaces":[]},
  {"dir":"omarchy-mac-boot","pkgbase":"omarchy-mac-boot","arches":["aarch64"],"names":["omarchy-mac-boot"],"provides":["omarchy-apple-boot","omarchy-first-boot"],"replaces":["omarchy-apple-boot","omarchy-first-boot"]},

@@ -1,0 +1,29 @@
+# Maintainer: Sean <seankd3@users.noreply.github.com>
+
+pkgname=omarchy-live-themes
+pkgver=20261204.r463.ga7c317c
+pkgrel=1
+_commit=a7c317c6e76a34877fb91dd668fe99eb26d0e64f
+pkgdesc="Live reactive shader backdrops and color-keyed glass plugin for Omarchy themes"
+arch=('x86_64' 'aarch64')
+url='https://github.com/seankd3/omarchy-live-themes'
+license=('MIT')
+# A Hyprland plugin only loads into the exact Hyprland build it was compiled
+# against. rebuild_on in .omarchy/package.json rebuilds it with every Hyprland,
+# and bin/sync-rebuilds moves these pins to the Hyprland it rebuilds against.
+depends=('glibc' 'libgcc' 'libstdc++' 'cairo' 'libdrm' 'libinput' 'pixman' 'systemd-libs' 'wayland' 'libxkbcommon')
+depends_x86_64=('hyprland=0.57.2')
+depends_aarch64=('hyprland=0.57.2')
+makedepends=('pkgconf')
+options=('!lto' '!debug')
+source=("$pkgname-$_commit.tar.gz::$url/archive/$_commit.tar.gz")
+sha256sums=('f75646b6f66c4c3e6e631ba715606badb3f4f1b9c22f319caa0e4063a8ca307a')
+
+build() {
+  make -C "$srcdir/$pkgname-$_commit/plugin"
+}
+
+package() {
+  make -C "$srcdir/$pkgname-$_commit/plugin" install DESTDIR="$pkgdir" ENGINE=/usr/lib/omarchy-live-themes
+  install -Dm644 "$srcdir/$pkgname-$_commit/LICENSE" "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}

@@ -1,0 +1,24 @@
+{
+  "source": "local",
+  "rebuild_on": [
+    "hyprland"
+  ],
+  "upstream": {
+    "watch": {
+      "git_branch": "https://github.com/seankd3/omarchy-live-themes.git",
+      "branch": "main",
+      "version": "{date}.r{count}.g{commit:.7}",
+      "variables": {
+        "_commit": "{commit}"
+      }
+    }
+  },
+  "rebuilt_against": {
+    "x86_64": {
+      "hyprland": "0.57.2-12"
+    },
+    "aarch64": {
+      "hyprland": "0.57.2-12"
+    }
+  }
+}
